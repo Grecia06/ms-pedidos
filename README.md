@@ -2,7 +2,7 @@
 
 API REST para gestión de pedidos de clientes. El campo `total` se calcula automáticamente en el backend (`total = cantidad × precioUnitario`). El estado del pedido se maneja con un enum tipado que garantiza integridad de datos.
 
-🌐 **Producción:** https://ms-pedidos-zgv6.onrender.com
+🌐 **Producción:** https://ms-pedidos-1bte.onrender.com
 
 ---
 
